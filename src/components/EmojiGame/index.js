@@ -65,7 +65,7 @@ class EmojiGame extends Component {
     if (isEmojiClicked) {
       this.finishGameAndSetTopScore(clickedEmojisLength)
     } else {
-      if (clickedEmojisLength === emojisList.length - 1) {
+      if (clickedEmojisLength === emojisList.length) {
         this.finishGameAndSetTopScore(emojisList.length)
       }
 
